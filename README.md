@@ -1,8 +1,16 @@
-# Cuevaza
+# Juan Cuevaz
 
-Sistemas distintos primero. Después, estudio de mercado. Al final, herramientas de software y hardware.
+Cuevaza · [Mos Ex Machina](https://github.com/CuevazaArt) · México
 
-El trabajo con cuentas reales no está en este perfil.
+Diseño sistemas que se pueden comprobar. Una imagen, una plantilla de papel, un kernel que deja constancia, un estudio de mercado que no toca la cuenta. El trabajo con cuentas reales no está en este perfil.
+
+Contacto de marca y licencias: contact@mosexmachina.org
+
+## Oficio
+
+Trabajo de punta a punta. Bajo un modelo a una hoja que se imprime a escala real, convierto un dato en una imagen que delata cualquier cambio, y armo programas de escritorio cuyo resultado se puede volver a medir. Python, Rust y Flutter, según lo que la pieza pida.
+
+Lo que aparece aquí tiene tres capas. Primero, las piezas distintas: objeto, imagen y juego. Después, el estudio de mercado, siempre en observación o en papel. Al final, herramientas que sirven a un aparato o a un buzón, en la máquina de quien las usa.
 
 ## Primero, lo distinto
 
@@ -11,7 +19,7 @@ El trabajo con cuentas reales no está en este perfil.
 | [mosaico-criptografico](https://github.com/CuevazaArt/mosaico-criptografico) | Una dirección XRPL se vuelve una imagen. Si cambia un carácter, cambia el mosaico. |
 | [DonPi-aton](https://github.com/CuevazaArt/DonPi-aton) | Plantillas a escala real para una piñata de papel y cartón. El dodo de 1 m se imprime en hoja de oficina. Python. |
 | [ascii-crawler-web3](https://github.com/CuevazaArt/ascii-crawler-web3) | Arcade sobre el ledger XRPL. El modo simulado no pide fondos. El modo en vivo sí. |
-| [ethical-android-mvp](https://github.com/CuevazaArt/ethical-android-mvp) | Kernel local de decisiones, con memoria. Escritorio en Flutter y API en Python. |
+| [ethical-android-mvp](https://github.com/CuevazaArt/ethical-android-mvp) | Ethos. Kernel local de decisiones, con memoria. Escritorio en Flutter y API en Python. |
 
 ## Trading y estudio de mercado
 
