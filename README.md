@@ -38,4 +38,3 @@ Ninguno envía órdenes a una cuenta real.
 | Repositorio | Qué es |
 | --- | --- |
 | [PlanMeter](https://github.com/CuevazaArt/PlanMeter) | Mide el consumo de datos de un MiFi en Windows para elegir el plan con evidencia. |
-| [Mail_Organizer](https://github.com/CuevazaArt/Mail_Organizer) | Organiza Gmail en la máquina local. El código está; las credenciales y el correo no. |
