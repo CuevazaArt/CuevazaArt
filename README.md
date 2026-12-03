@@ -4,7 +4,7 @@ Cuevaza · [Mos Ex Machina](https://github.com/CuevazaArt) · México
 
 Diseño sistemas que se pueden comprobar. Una imagen, una plantilla de papel, un kernel que deja constancia, un estudio de mercado que no toca la cuenta. El trabajo con cuentas reales no está en este perfil.
 
-Contacto de marca y licencias: contact@mosexmachina.org
+Contacto de marca y licencias: [perfil de GitHub](https://github.com/CuevazaArt)
 
 ## Oficio
 
