@@ -1,41 +1,30 @@
-# Juan Cuevaz
+# Hi, I'm Juan 👋
 
-Cuevaza · [Mos Ex Machina](https://github.com/CuevazaArt) · México
+**Programador Navaja Suiza** · AI-assisted developer · Mexico 🇲🇽 · **Open to remote work**
 
-Diseño sistemas que se pueden comprobar. Una imagen, una plantilla de papel, un kernel que deja constancia, un estudio de mercado que no toca la cuenta. El trabajo con cuentas reales no está en este perfil.
+I build working software end to end with AI as my pair programmer: bots, automation, desktop tools and small web apps. **Python** is my main language; I also work with **TypeScript/JavaScript, Flutter/Dart, Rust, Godot (GDScript/C#) and PowerShell**, and I learn new stacks quickly. My professional background is in health sciences (cytotechnology) and architecture, which is why I care about careful, verifiable work.
 
-Contacto de marca y licencias: [perfil de GitHub](https://github.com/CuevazaArt)
+*Español: desarrollador asistido por IA, Python como lenguaje principal, buscando trabajo remoto.*
 
-## Oficio
+## Featured projects
 
-Trabajo de punta a punta. Bajo un modelo a una hoja que se imprime a escala real, convierto un dato en una imagen que delata cualquier cambio, y armo programas de escritorio cuyo resultado se puede volver a medir. Python, Rust y Flutter, según lo que la pieza pida.
+| Project | What it is | Stack |
+| --- | --- | --- |
+| [ethical-android-mvp (Ethos)](https://github.com/CuevazaArt/ethical-android-mvp) | Local decision kernel with memory; Flutter desktop app and Python API. | Python, Flutter, C++ |
+| [generikDBHistogramData](https://github.com/CuevazaArt/generikDBHistogramData) | Backtesting data lake with Parquet, SQLite metadata and an optional Rust engine. | Python, Rust |
+| [cvzBackTestForBotsInHistograms](https://github.com/CuevazaArt/cvzBackTestForBotsInHistograms) | Single-binary desktop backtester, no server needed. | Flutter/Dart |
+| [Oteador](https://github.com/CuevazaArt/Oteador) | Watches exchange listing announcements and sends alerts. Read-only, never trades. Includes CI. | Python |
+| [mosaico-criptografico](https://github.com/CuevazaArt/mosaico-criptografico) | Turns an XRPL address into a visual fingerprint: change one character and the mosaic changes. | JavaScript |
+| [ascii-crawler-web3](https://github.com/CuevazaArt/ascii-crawler-web3) | "Leak Runner", a small arcade game on the XRPL ledger with a simulated mode. | JavaScript |
+| [DonPi-aton](https://github.com/CuevazaArt/DonPi-aton) | Life-size paper and cardboard piñata templates generated from a 3D model, printable at home. | Python, Blender |
+| [PlanMeter](https://github.com/CuevazaArt/PlanMeter) | Measures MiFi data usage on Windows to choose a plan with evidence. | PowerShell |
 
-Lo que aparece aquí tiene tres capas. Primero, las piezas distintas: objeto, imagen y juego. Después, el estudio de mercado, siempre en observación o en papel. Al final, herramientas que sirven a un aparato o a un buzón, en la máquina de quien las usa.
+Everything here is a personal or learning project. The trading-related repositories are research, backtesting, monitoring and paper-trading prototypes. They are not production services and make no performance claims.
 
-## Primero, lo distinto
+## Stack
 
-| Repositorio | Qué es |
-| --- | --- |
-| [mosaico-criptografico](https://github.com/CuevazaArt/mosaico-criptografico) | Una dirección XRPL se vuelve una imagen. Si cambia un carácter, cambia el mosaico. |
-| [DonPi-aton](https://github.com/CuevazaArt/DonPi-aton) | Plantillas a escala real para una piñata de papel y cartón. El dodo de 1 m se imprime en hoja de oficina. Python. |
-| [ascii-crawler-web3](https://github.com/CuevazaArt/ascii-crawler-web3) | Arcade sobre el ledger XRPL. El modo simulado no pide fondos. El modo en vivo sí. |
-| [ethical-android-mvp](https://github.com/CuevazaArt/ethical-android-mvp) | Ethos. Kernel local de decisiones, con memoria. Escritorio en Flutter y API en Python. |
+`Python` · `TypeScript` · `JavaScript` · `Flutter / Dart` · `Rust` · `Godot` · `SQLite / Parquet` · `FastAPI` · `Git / GitHub` · `CI` · `AI-assisted development`
 
-## Trading y estudio de mercado
+## Contact
 
-Ninguno envía órdenes a una cuenta real.
-
-| Repositorio | Qué es |
-| --- | --- |
-| [Oteador](https://github.com/CuevazaArt/Oteador) | Vigila anuncios de listado. Python, alertas y CI. |
-| [generikDBHistogramData](https://github.com/CuevazaArt/generikDBHistogramData) | Backtesting con lago en Parquet, metadatos en SQLite y un motor opcional en Rust. |
-| [cvzBackTestForBotsInHistograms](https://github.com/CuevazaArt/cvzBackTestForBotsInHistograms) | El mismo problema, como un solo binario de escritorio en Flutter/Dart. |
-| [presagio_arbitro](https://github.com/CuevazaArt/presagio_arbitro) | Arbitraje spot en papel sobre cotizaciones públicas. |
-| [monitor_notificador_avanzado](https://github.com/CuevazaArt/monitor_notificador_avanzado) | El antecesor de Oteador. Avisa por Discord o Telegram. No opera. |
-
-## Servicios de software y hardware
-
-| Repositorio | Qué es |
-| --- | --- |
-| [PlanMeter](https://github.com/CuevazaArt/PlanMeter) | Mide el consumo de datos de un MiFi en Windows para elegir el plan con evidencia. |
-| [Mail_Organizer](https://github.com/CuevazaArt/Mail_Organizer) | Organiza Gmail en la máquina local. El código está; las credenciales y el correo no. |
+[LinkedIn: Juan Valentin Ochoa Fletes](https://www.linkedin.com/in/juan-valentin-ochoa-fletes-313134104)
