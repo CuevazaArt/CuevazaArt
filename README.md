@@ -4,7 +4,7 @@
 
 I build working software end to end with AI as my pair programmer: bots, automation, desktop tools and small web apps. **Python** is my main language; I also work with **TypeScript/JavaScript, Flutter/Dart, Rust, Godot (GDScript/C#) and PowerShell**, and I learn new stacks quickly. My professional background is in health sciences (cytotechnology) and architecture, which is why I care about careful, verifiable work.
 
-*Español: desarrollador asistido por IA, Python como lenguaje principal, buscando trabajo remoto.*
+🇪🇸 **Resumen:** desarrollador asistido por IA, Python como lenguaje principal, buscando trabajo remoto.
 
 ## Featured projects
 
